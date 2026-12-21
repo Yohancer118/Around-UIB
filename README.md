@@ -2,7 +2,7 @@
 Link Website: https://moonlit-cranachan-e794f1.netlify.app
 
 Dalam file zip terisi:
-index.html/
-style.css/
-script.js/
-extensions.json
+index.html <br />
+style.css <br />
+script.js <br />
+extensions.json <br />
